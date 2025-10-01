@@ -1,6 +1,6 @@
-# WARP.md
+# Mukesh.md
 
-This file provides guidance to WARP (warp.dev) when working with code in this repository.
+This file provides guidance to mukesh when working with code in this repository.
 
 ## Development Commands
 
